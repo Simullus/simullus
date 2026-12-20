@@ -1,0 +1,5 @@
+site_name: Simullus Documentation
+site_url: https://simullus.readthedocs.io/
+repo_url: https://github.com/Simullus/simullus
+nav:
+  - Overview: index.md

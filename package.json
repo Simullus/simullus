@@ -1,0 +1,26 @@
+{
+  "name": "simullus",
+  "version": "0.0.1",
+  "description": "Simullus — Official Namespace Package for On-Premises Sim-to-Real Thermal Calibration & OOD Reliability Runtime (Simullus, Inc.)",
+  "main": "index.js",
+  "bin": {
+    "simullus": "./index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Simullus/simullus.git"
+  },
+  "keywords": [
+    "simullus",
+    "thermal-simulation",
+    "cfd",
+    "cae",
+    "sim-to-real",
+    "ood-detection",
+    "3d-ic",
+    "physics-ai"
+  ],
+  "author": "Simullus, Inc. <jerry@simullus.com> (https://www.simullus.com)",
+  "license": "UNLICENSED",
+  "homepage": "https://www.simullus.com"
+}

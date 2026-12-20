@@ -1,0 +1,29 @@
+name: Publish Official Namespace Stub to PyPI
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  pypi-publish:
+    name: Build & Publish simullus via PyPI Trusted Publishing
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/simullus
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install build
+        run: python -m pip install --upgrade build
+      - name: Build sdist and wheel
+        run: python -m build
+      - name: Publish to PyPI (OIDC Trusted Publisher — zero API token needed)
+        uses: pypa/gh-action-pypi-publish@release/v1
